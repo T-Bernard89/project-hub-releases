@@ -2,6 +2,8 @@
 
 Your Claude Code projects on your phone: write to a project, see Claude's replies, answer its questions.
 
+Free to use, not open source: you may install and run unmodified releases for personal or internal use. Copying, changing or redistributing it needs a written agreement; see `LICENSE` in the download.
+
 ## Install
 
 **Windows:** download `project-hub-windows-setup.cmd` from the [newest release](https://github.com/T-Bernard89/project-hub-releases/releases/latest) and double-click it (if Windows says it protected your PC, choose More info, then Run anyway).
