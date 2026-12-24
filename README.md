@@ -21,6 +21,9 @@ Android: install `project-hub-android-*.apk` from the hub's Settings page (or fr
 
 A Windows PC can also just join a hub on another machine: `install.cmd --join ADDRESS`. Updates install themselves once a day.
 
+**Something not right, or missing?** Settings, then Send feedback in the hub writes it up for you and uses none of your Claude usage. Without the hub
+running, [write it here](https://github.com/T-Bernard89/project-hub-releases/issues/new) (public, needs a free GitHub account).
+
 **[Download the newest release](https://github.com/T-Bernard89/project-hub-releases/releases/latest)**
 
 Each download has a SHA-256 beside it; installs check it before updating.
